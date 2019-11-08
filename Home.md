@@ -5,7 +5,7 @@ Welcome on the documentation Wiki of the Shortcodesthunder Plugin for October CM
 
 | Shortcode | Description | Link | Status |
 | --- | --- | --- | :---: |
-| Alert | Nice Alerts | [documentation](./alert) | ![](./images/i/flag-green.png) |
+| Alert | Nice Alerts | [documentation](./shortcodes/alert) | ![](./images/i/flag-green.png) |
 | Align | Easier way to align elements | [documentation](./shortcodes/align.md) | ![](./images/i/flag-green.png) |
 | BootstrapButton | Bootstrap buttons made easy | [documentation](shortcodes/bootstrapbutton.md) | ![](./images/i/flag-green.png) | 
 | BootstrapTable | Easy conversion of markdown tables to Bootstrap  | [documentation](shortcodes/bootstraptable.md) |![](./images/i/flag-green.png) |
