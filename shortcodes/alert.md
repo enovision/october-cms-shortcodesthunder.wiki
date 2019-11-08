@@ -1,11 +1,8 @@
 ## alert
+
 Easy way to create an colored alert to draw the attention of your audience.
 
 ![](../images/alert.png)
-
-## Sample ##
-
-![Color](../../images/alert.png)
 
 ## Usage ##
 
@@ -13,53 +10,32 @@ Easy way to create an colored alert to draw the attention of your audience.
 [alert type="info" class="more classes"]This is an alert[/alert]
 ```
 
-## Structure and options ##
-
-### Structure
+## Specifications ##
 
 | shortcode | optional | optional  | ] | content | /shortcode  |
 | --- | --- | --- | --- | ---| ---|
-| [alert  | [type="{type}"]  | class="{classes}" | ]  | {content} |  [/alert] |
+| `[alert`  | `[type="{type}"]`  | `class="{classes}"` | ]  | {content} |  `[/alert]` |
 
 
-### Options
-
-#### type
+### type
 
 Gives the alert a style according to the bootstrap color standard schemes
 
-###### specification
 |||
 | --- | --- |
 | type | string |
 | required | no |
 | default | "info" |
+| values | primary, success, danger, warning, info |
 
-
-###### values 
-* primary
-* success
-* danger
-* warning
-* info
 
 ### class
 
 Additional classes added to the alert
-
-###### specification
 
 |||
 | --- | --- |
 | type | string delimited by ' ' (blank) |
 | required | no |
 | default | blank ('') |
-
-
-###### values
-`class="more than one class"`
-
-
-| class | string | No | additional css classes delimited by ' ' |  | blank  | `[alert class="one two three"]Sample with class[/alert]` |
-
-
+| values | `class="more than one class"` |
