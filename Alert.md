@@ -1,9 +1,7 @@
-# Alert
+## alert
+Easy way to create an colored alert to draw the attention of your audience.
 
-Shortcode: **alert**
-
-## Purpose ##
-bla bla
+![](/images/alert.png)
 
 ## Sample ##
 
